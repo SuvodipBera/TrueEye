@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">TrueEye</string>
+    <string name="tagline">Real or AI? Check in 2 seconds.</string>
+    <string name="upload_button">Upload Photo / Video</string>
+    <string name="badge_private">100% Private</string>
+    <string name="badge_no_signup">No Sign-up Needed</string>
+    <string name="badge_fast">Result in 2 Seconds</string>
+
+    <string name="chooser_title">Choose how to check</string>
+    <string name="chooser_subtitle">Pick a photo or short video from your phone</string>
+    <string name="chooser_gallery">Choose from Gallery</string>
+    <string name="chooser_gallery_desc">Pick any saved photo or video</string>
+    <string name="chooser_camera_photo">Take a Photo</string>
+    <string name="chooser_camera_photo_desc">Point your camera at a screen or picture</string>
+    <string name="chooser_camera_video">Record a Video</string>
+    <string name="chooser_camera_video_desc">Record a short clip to check</string>
+
+    <string name="demo_section_title">Try without uploading</string>
+    <string name="demo_section_subtitle">Tap either sample below to see how TrueEye works</string>
+    <string name="demo_real_title">Real Photo</string>
+    <string name="demo_real_subtitle">Tap to test</string>
+    <string name="demo_ai_title">AI Photo</string>
+    <string name="demo_ai_subtitle">Tap to test</string>
+
+    <string name="tips_title">How to stay safe from fake photos</string>
+    <string name="tip_1_title">Check hands, eyes, and backgrounds</string>
+    <string name="tip_1_body">AI photos often have extra fingers, uneven eyes, or strange blurry backgrounds.</string>
+    <string name="tip_2_title">Watch out for overly smooth skin</string>
+    <string name="tip_2_body">Real people have natural lines and texture. AI skin often looks waxy or airbrushed.</string>
+    <string name="tip_3_title">Pause before sharing shocking news</string>
+    <string name="tip_3_body">Fake images are often made to surprise or scare you. Check before forwarding.</string>
+
+    <string name="step_1_label">1. Preview</string>
+    <string name="step_2_label">2. Result</string>
+    <string name="step_3_label">3. Why</string>
+
+    <string name="analyzing_photo_title">Checking your photo…</string>
+    <string name="analyzing_video_title">Checking your video…</string>
+    <string name="analyzing_subtitle">Looking closely for signs of AI. Usually takes 2 seconds.</string>
+
+    <string name="result_ai_headline">This looks AI-Generated</string>
+    <string name="result_real_headline">This looks Real</string>
+    <string name="result_confidence_label">Confidence</string>
+    <string name="why_section_title">Why TrueEye thinks this</string>
+
+    <string name="share_result_button">Share Result</string>
+    <string name="check_another_button">Check Another</string>
+    <string name="try_again_button">Try Again</string>
+    <string name="back_home_button">Back to Home</string>
+
+    <string name="error_title">Could not check right now</string>
+    <string name="trust_footer">TrueEye gives an estimate, not 100% proof. Always double-check important news.</string>
+</resources>

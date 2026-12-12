@@ -1,0 +1,6 @@
+{
+  "name": "TrueEye",
+  "description": "Simple AI vs Real photo and video detector built for everyday users to check media in seconds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
